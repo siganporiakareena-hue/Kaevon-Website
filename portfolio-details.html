@@ -1,0 +1,691 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Testimonials | Kaevon</title>
+  <meta name="description" content="Explore how Kaevon uses AI agents, intelligent automation and custom systems to solve business challenges.">
+
+  <link href="assets/img/kaevon-favicon.png" rel="icon" type="image/png">
+  <link href="assets/img/kaevon-favicon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent-color: #ff0000;
+    }
+
+    .case-study-section {
+      padding: 70px 0;
+    }
+
+    .case-study-section:nth-child(even) {
+      background: #f7f7f7;
+    }
+
+    .case-study-card {
+      background: #fff;
+      border: 1px solid rgba(0, 0, 0, 0.08);
+      border-radius: 14px;
+      padding: 35px;
+      height: 100%;
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .case-study-card:hover {
+      transform: scale(1.015);
+      box-shadow: 0 14px 35px rgba(0, 0, 0, 0.07);
+    }
+
+    .case-study-number {
+      display: inline-block;
+      color: #ff0000;
+      font-weight: 700;
+      font-size: 13px;
+      letter-spacing: 2px;
+      margin-bottom: 15px;
+    }
+
+    .case-study-card h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-size: 30px;
+      font-weight: 700;
+      margin-bottom: 8px;
+    }
+
+    .case-study-card .owner {
+      color: #666;
+      margin-bottom: 25px;
+      font-size: 14px;
+    }
+
+    .case-study-card h3 {
+      font-size: 16px;
+      font-weight: 700;
+      color: #ff0000;
+      margin-top: 24px;
+      margin-bottom: 8px;
+    }
+
+    .case-study-card p {
+      color: #444;
+      font-size: 15px;
+      line-height: 1.8;
+      margin-bottom: 0;
+    }
+
+    .case-study-card .result {
+      margin-top: 25px;
+      padding: 20px;
+      background: #fff4f4;
+      border-left: 4px solid #ff0000;
+      border-radius: 5px;
+    }
+
+    .case-study-card .result h3 {
+      margin-top: 0;
+    }
+
+    .case-study-card .result p {
+      color: #111;
+      font-weight: 600;
+    }
+
+    .case-study-icon {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      width: 54px;
+      height: 54px;
+      border-radius: 12px;
+      background: #fff0f0;
+      color: #ff0000;
+      font-size: 26px;
+      margin-bottom: 20px;
+    }
+
+    .case-study-intro {
+      max-width: 760px;
+      color: #666;
+      line-height: 1.8;
+    }
+
+    .case-study-cta {
+      text-align: center;
+      padding: 65px 25px;
+    }
+
+    .case-study-cta h2 {
+      margin-bottom: 15px;
+    }
+
+    @media (max-width: 767px) {
+      .case-study-section {
+        padding: 40px 0;
+      }
+
+      .case-study-card {
+        padding: 25px;
+      }
+
+      .case-study-card h2 {
+        font-size: 25px;
+      }
+    }
+    
+/* =========================================
+   KAEVON CASE STUDIES — TYPOGRAPHY & COLOURS
+   ========================================= */
+
+/* Load the heading font */
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap');
+
+/* White backgrounds throughout the case-study sections */
+.case-study-section,
+.case-study-section:nth-child(even),
+.case-study-card {
+  background: #ffffff !important;
+}
+
+/* All main headings and section headings */
+.page-title h1,
+.case-study-card h2,
+.case-study-card h3,
+.case-study-cta h2 {
+  font-family: 'Cormorant Garamond', serif !important;
+  color: #ff0000 !important;
+  font-weight: 600;
+}
+
+/* Main page heading */
+.page-title h1 {
+  font-size: clamp(38px, 5vw, 56px);
+  line-height: 1.15;
+}
+
+/* Individual case-study titles */
+.case-study-card h2 {
+  font-size: 34px;
+  line-height: 1.2;
+  margin-bottom: 12px;
+}
+
+/* Smaller headings: The Problem, What We Built, Impact, etc. */
+.case-study-card h3 {
+  font-size: 23px;
+  line-height: 1.3;
+  margin-top: 26px;
+  margin-bottom: 10px;
+}
+
+/* All body copy and supporting content: pure black */
+body,
+.case-study-card p,
+.case-study-intro,
+.case-study-cta p,
+.case-study-card .owner,
+.case-study-number,
+.breadcrumbs,
+.breadcrumbs li,
+.breadcrumbs a {
+  color: #000000 !important;
+}
+
+/* Keep body copy in the existing site font */
+body,
+.case-study-card p,
+.case-study-card .owner,
+.case-study-intro,
+.case-study-cta p {
+  font-family: 'Inter', sans-serif;
+}
+
+/* Case-study labels: red, clear and readable */
+.case-study-number {
+  color: #ff0000 !important;
+  font-family: 'Inter', sans-serif;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+}
+
+/* Constructra and other external links */
+.case-study-card a {
+  color: #ff0000 !important;
+}
+
+.case-study-card a:hover {
+  color: #000000 !important;
+}
+
+/* Icons */
+.case-study-icon {
+  color: #ff0000 !important;
+  background: #ffffff !important;
+  border: 1px solid #ff0000;
+}
+
+/* Impact/result panels: white with a red accent */
+.case-study-card .result {
+  background: #ffffff !important;
+  border-left: 4px solid #ff0000 !important;
+  border-radius: 0;
+}
+
+.case-study-card .result h3 {
+  color: #ff0000 !important;
+}
+
+.case-study-card .result p {
+  color: #000000 !important;
+}
+
+/* Clean card borders and hover effect */
+.case-study-card {
+  border: 1px solid #000000 !important;
+  border-radius: 10px;
+  box-shadow: none;
+}
+
+.case-study-card:hover {
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.08);
+}
+
+/* CTA heading */
+.case-study-cta h2 {
+  font-size: clamp(30px, 4vw, 42px);
+}
+
+/* CTA body copy stays black */
+.case-study-cta p {
+  color: #000000 !important;
+}
+
+/* Navigation: retain existing font, use black text */
+#header .navmenu a {
+  color: #000000 !important;
+}
+
+#header .navmenu a:hover,
+#header .navmenu a.active {
+  color: #ff0000 !important;
+}
+
+/* Keep the existing dark footer, but remove grey text */
+#footer.footer.dark-background {
+  color: #ffffff !important;
+}
+
+#footer.footer.dark-background p,
+#footer.footer.dark-background h4,
+#footer.footer.dark-background a,
+#footer.footer.dark-background .copyright {
+  color: #ffffff !important;
+}
+
+#footer.footer.dark-background a:hover {
+  color: #ff0000 !important;
+}
+
+/* Mobile heading sizes */
+@media (max-width: 767px) {
+  .page-title h1 {
+    font-size: 38px;
+  }
+
+  .case-study-card h2 {
+    font-size: 29px;
+  }
+
+  .case-study-card h3 {
+    font-size: 21px;
+  }
+}
+
+  </style>
+</head>
+
+<body class="portfolio-details-page">
+
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Kaevon<span>.</span></h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="portfolio-details.html" class="active">Testimonials</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a href="index.html#contact" class="btn-cta d-none d-xl-inline-flex">
+        Book a Free Audit
+      </a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Page Title -->
+    <div class="page-title" data-aos="fade">
+      <div class="heading">
+        <div class="container">
+          <div class="row">
+            <div class="col-lg-9">
+              <nav class="breadcrumbs">
+                <ol>
+                  <li><a href="index.html">Home</a></li>
+                  <li class="current">Testimonials & Case Studies</li>
+                </ol>
+              </nav>
+
+              <h1>Solutions in Action</h1>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    
+    <!-- Case Study 1: Constructra -->
+    <section id="constructra" class="case-study-section">
+      <div class="container" data-aos="fade-up">
+        <div class="case-study-card">
+
+          <span class="case-study-number">CASE STUDY 01</span>
+
+          <div class="case-study-icon">
+            <i class="bi bi-building"></i>
+          </div>
+
+          <h2>Constructra</h2>
+
+          <p class="owner">
+            Founder: Cesar Bullon |
+            <a href="https://www.constructra.ai/" target="_blank" rel="noopener noreferrer">
+              constructra.ai
+            </a>
+          </p>
+
+          <p class="owner">Construction Operations Platform · SaaS</p>
+
+          <h3>The Problem</h3>
+          <p>
+            Managing construction projects across budgets, schedules,
+            subcontractors, documents, and payment draws can create
+            fragmented workflows and unnecessary manual work.
+          </p>
+
+          <h3>What We Built</h3>
+          <p>
+            Built Constructra, a construction operations platform that
+            connects project estimates, trade budgets, phased schedules,
+            subcontractor workflows, document management, invoices, and
+            draw reviews in one unified system.
+          </p>
+
+          <h3>Problem Solved</h3>
+          <p>
+            Construction project workflows are brought together in one
+            connected platform, helping organize project information and
+            coordinate financial and operational activities from the
+            initial estimate through the final draw.
+          </p>
+
+          <div class="result">
+            <h3><i class="bi bi-check-circle"></i> Impact</h3>
+            <p>
+              A connected project workflow from the initial estimate to
+              final draw, with better financial visibility, streamlined
+              subcontractor coordination, and more organized project
+              operations.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study 2: Maruti Solutions -->
+    <section id="maruti-solutions" class="case-study-section">
+      <div class="container" data-aos="fade-up">
+        <div class="case-study-card">
+
+          <span class="case-study-number">CASE STUDY 01</span>
+          <div class="case-study-icon">
+            <i class="bi bi-telephone-inbound"></i>
+          </div>
+
+          <h2>Maruti Solutions</h2>
+          <p class="owner">Owner: Network Client</p>
+
+          <h3>The Problem</h3>
+          <p>
+            Maruti Solutions received many daily calls asking for product prices.
+            Customers also frequently wanted to place orders during those calls,
+            creating repetitive work around price enquiries and order processing.
+          </p>
+
+          <h3>What We Built</h3>
+          <p>
+            We built an AI Receptionist that checks the latest product prices
+            directly from the database, answers customer enquiries, and sends
+            a WhatsApp payment link to help customers proceed with their orders.
+          </p>
+
+          <h3>Problem Solved</h3>
+          <p>
+            Price enquiries and order processing became automated, reducing the
+            need to handle every routine enquiry manually.
+          </p>
+
+          <div class="result">
+            <h3><i class="bi bi-check-circle"></i> Result</h3>
+            <p>
+              Faster responses, less manual calling, and smoother order processing.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study 3: The Barber Shop CA -->
+    <section id="barber-shop" class="case-study-section">
+      <div class="container" data-aos="fade-up">
+        <div class="case-study-card">
+
+          <span class="case-study-number">CASE STUDY 02</span>
+          <div class="case-study-icon">
+            <i class="bi bi-calendar2-check"></i>
+          </div>
+
+          <h2>The Barber Shop CA</h2>
+          <p class="owner">Owner: Andrew</p>
+
+          <h3>The Problem</h3>
+          <p>
+            There was no receptionist available to handle calls and WhatsApp
+            bookings. The owner had to manage everything himself, and many
+            booking opportunities were missed.
+          </p>
+
+          <h3>What We Built</h3>
+          <p>
+            We built an AI Receptionist and WhatsApp Chatbot that checks
+            available appointment slots, takes bookings, and handles payments.
+          </p>
+
+          <h3>Problem Solved</h3>
+          <p>
+            Incoming calls and WhatsApp booking enquiries can be handled
+            automatically, reducing the need for the owner to manage every
+            booking personally.
+          </p>
+
+          <div class="result">
+            <h3><i class="bi bi-graph-up-arrow"></i> Result</h3>
+            <p>Around 50% increase in leads.</p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study 4: Cox Automotive -->
+    <section id="cox-automotive" class="case-study-section">
+      <div class="container" data-aos="fade-up">
+        <div class="case-study-card">
+
+          <span class="case-study-number">CASE STUDY 03</span>
+          <div class="case-study-icon">
+            <i class="bi bi-gear-wide-connected"></i>
+          </div>
+
+          <h2>Cox Automotive</h2>
+
+          <h3>The Problem</h3>
+          <p>
+            Employees had to collect vehicle data manually from multiple systems.
+            This made some repair-estimate workflows take between 8 and 48 hours.
+          </p>
+
+          <h3>What We Built</h3>
+          <p>
+            We built an Agentic AI system that collects vehicle data from
+            different systems, analyses it, and completes the required workflow.
+          </p>
+
+          <h3>Problem Solved</h3>
+          <p>
+            Manual data collection and repetitive workflow steps were automated,
+            helping employees move through the repair-estimate process more efficiently.
+          </p>
+
+          <div class="result">
+            <h3><i class="bi bi-clock-history"></i> Result</h3>
+            <p>
+              Repair-estimate time reduced from workflows taking 8–48 hours
+              to around 30 minutes.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Case Study 5: Fabletics -->
+    <section id="fabletics" class="case-study-section">
+      <div class="container" data-aos="fade-up">
+        <div class="case-study-card">
+
+          <span class="case-study-number">CASE STUDY 04</span>
+          <div class="case-study-icon">
+            <i class="bi bi-headset"></i>
+          </div>
+
+          <h2>Fabletics</h2>
+
+          <h3>The Problem</h3>
+          <p>
+            Customer support teams had to handle large volumes of questions
+            about orders, subscriptions, returns, and cancellations, especially
+            during peak periods.
+          </p>
+
+          <h3>What We Built</h3>
+          <p>
+            We built an AI Agent that checks customer accounts, orders,
+            subscriptions, and policies, and takes the required actions.
+          </p>
+
+          <h3>Problem Solved</h3>
+          <p>
+            Common customer requests could be handled without requiring
+            manual support for every step, helping support teams manage
+            their workload more effectively.
+          </p>
+
+          <div class="result">
+            <h3><i class="bi bi-check-circle"></i> Result</h3>
+            <p>
+              Faster customer resolution and support that can handle higher volumes.
+            </p>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="case-study-cta">
+      <div class="container" data-aos="fade-up">
+        <span class="case-study-number">YOUR NEXT SUCCESS STORY</span>
+        <h2>Have a challenge we can help solve?</h2>
+        <p class="mb-4">
+          Let's explore how AI, software, and automation can work for your business.
+        </p>
+        <a href="index.html#contact" class="btn-pill">
+          Let's Talk <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer id="footer" class="footer dark-background">
+
+
+    <div class="container footer-top">
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6 footer-about">
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Kaevon<span class="dot">.</span></span>
+          </a>
+
+          <p>
+            AI systems, custom software, and business automation designed
+            to help teams work smarter and grow with confidence.
+          </p>
+        </div>
+
+        <div class="col-lg-2 col-md-3 col-6 footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="portfolio-details.html">Testimonials</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 col-6 footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="agentic-commerce.html">Agentic Commerce</a></li>
+            <li><a href="ai-systems.html">AI Systems and Agents</a></li>
+            <li><a href="product-development.html">Product Development</a></li>
+            <li><a href="business-automation.html">Business Automation</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-contact">
+          <h4>Get in Touch</h4>
+          <a href="index.html#contact" class="email-link">Contact Kaevon</a>
+          <p>Have a project in mind? We'd love to hear from you.</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>
+        © <span>Copyright</span>
+        <strong class="px-1 sitename">Kaevon</strong>
+        <span>All Rights Reserved</span>
+      </p>
+    </div>
+
+  </footer>
+
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <div id="preloader"></div>
+
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,1636 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Kaevon | Agentic Commerce studio</title>
+  <meta name="description" content="Kaevon builds intelligent commerce systems, AI agents, custom software, and business automation.">
+
+  <!-- Kaevon Red K Favicon -->
+  <link href="assets/img/kaevon-favicon.png" rel="icon" type="image/png">
+  <link href="assets/img/kaevon-favicon.png" rel="apple-touch-icon">
+
+  <!-- Fonts -->
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <!-- Vendor CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    :root {
+      --accent-color: #ff0000;
+    }
+
+    /* Pure red accents */
+    .sitename span,
+    .sitename .dot {
+      color: #ff0000 !important;
+    }
+
+    .kicker,
+    .category,
+    .case-icon,
+    .service-item .item-top i,
+    .service-item .read-more,
+    .service-item .read-more i,
+    .link-arrow i,
+    .check-list li i {
+      color: #ff0000 !important;
+    }
+
+    .btn-pill,
+    .btn-cta {
+      background-color: #ff0000;
+      border-color: #ff0000;
+    }
+
+    .service-item {
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+
+    .service-item:hover {
+      transform: scale(1.025);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.08);
+    }
+
+    .service-item h4 a {
+      color: #ff0000 !important;
+    }
+
+    .services .service-list {
+      list-style: none;
+      padding: 0;
+      margin: 0 0 20px;
+    }
+
+    .services .service-list li {
+      display: flex;
+      gap: 8px;
+      align-items: flex-start;
+      font-size: 14px;
+      line-height: 1.5;
+      padding: 5px 0;
+      color: #111111;
+      font-weight: 700;
+    }
+
+    .services .service-list li i {
+      color: #111111 !important;
+      font-size: 15px;
+      line-height: 1.4;
+      flex-shrink: 0;
+    }
+
+    .services .service-item .item-top .index {
+      color: #111111;
+    }
+
+    .services .service-item .read-more {
+      color: #ff0000 !important;
+    }
+
+    /* Case study cards */
+    
+/* Compact horizontal case-study carousel */
+.portfolio .case-carousel {
+  overflow: hidden;
+  position: relative;
+  width: 100%;
+  padding: 8px 0 18px;
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+  mask-image: linear-gradient(to right, transparent, #000 3%, #000 97%, transparent);
+}
+
+.portfolio .case-carousel-track {
+  display: flex;
+  width: max-content;
+  gap: 18px;
+  animation: case-carousel-scroll 34s linear infinite;
+  will-change: transform;
+}
+
+.portfolio .case-carousel:hover .case-carousel-track,
+.portfolio .case-carousel:focus-within .case-carousel-track {
+  animation-play-state: paused;
+}
+
+.portfolio .case-mini-card {
+  box-sizing: border-box;
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  flex: 0 0 clamp(300px, 38vw, 460px);
+  min-height: 176px;
+  padding: 22px 24px;
+  color: inherit;
+  text-decoration: none;
+  background: var(--surface-color, #fff);
+  border: 1px solid rgba(0, 0, 0, 0.10);
+  border-radius: 12px;
+  transition: border-color .25s ease, box-shadow .25s ease, transform .25s ease;
+}
+
+.portfolio .case-mini-card:hover {
+  color: inherit;
+  border-color: #ff0000;
+  box-shadow: 0 10px 28px rgba(0, 0, 0, .07);
+  transform: translateY(-3px);
+}
+
+.portfolio .case-mini-icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 10px;
+  background: rgba(255, 0, 0, .07);
+  color: #ff0000;
+  font-size: 23px;
+}
+
+.portfolio .case-mini-copy {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  min-width: 0;
+}
+
+.portfolio .case-mini-category {
+  margin-bottom: 6px;
+  color: #ff0000;
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: .8px;
+  line-height: 1.4;
+  text-transform: uppercase;
+}
+
+.portfolio .case-mini-card strong {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--heading-color);
+  font-size: 19px;
+  font-weight: 700;
+  line-height: 1.25;
+}
+
+.portfolio .case-mini-summary {
+  display: -webkit-box;
+  overflow: hidden;
+  color: var(--default-color);
+  font-size: 13px;
+  line-height: 1.55;
+  -webkit-box-orient: vertical;
+  -webkit-line-clamp: 2;
+}
+
+.portfolio .case-mini-read {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  margin-top: 10px;
+  color: #ff0000;
+  font-size: 12px;
+  font-weight: 700;
+}
+
+.portfolio .case-carousel-note {
+  margin: 4px 0 0;
+  color: var(--default-color);
+  font-size: 12px;
+  opacity: .75;
+  text-align: center;
+}
+
+@keyframes case-carousel-scroll {
+  from { transform: translateX(0); }
+  to { transform: translateX(-50%); }
+}
+
+@media (max-width: 767px) {
+  .portfolio .case-mini-card {
+    flex-basis: min(84vw, 360px);
+    min-height: 170px;
+    padding: 18px;
+    gap: 13px;
+  }
+
+  .portfolio .case-mini-icon {
+    flex-basis: 40px;
+    width: 40px;
+    height: 40px;
+    font-size: 20px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .portfolio .case-carousel-track {
+    animation: none;
+  }
+
+  .portfolio .case-carousel {
+    overflow-x: auto;
+    -webkit-mask-image: none;
+    mask-image: none;
+  }
+}
+
+
+    /* New Ready When You Are section */
+    .ready-section {
+      padding: 90px 0;
+      background: #f7f7f7;
+    }
+
+    .ready-section .ready-kicker {
+      color: #ff0000;
+      font-weight: 700;
+      margin-bottom: 18px;
+      display: inline-block;
+    }
+
+    .ready-section h2 {
+      font-family: 'Space Grotesk', sans-serif;
+      font-weight: 700;
+      margin-bottom: 18px;
+    }
+
+    .ready-section p {
+      line-height: 1.8;
+      margin-bottom: 28px;
+    }
+
+    .ready-section .btn-pill {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+    }
+
+    @media (max-width: 767px) {
+      .portfolio .case-study-card {
+        padding: 24px;
+      }
+
+      .ready-section {
+        padding: 60px 0;
+      }
+    }
+    
+/* Ready When You Are - Black CTA Banner */
+.cta-section {
+  background: #0d0d0d !important;
+  color: #ffffff !important;
+  padding: 70px 0;
+}
+
+.cta-section .cta-label {
+  display: inline-block;
+  color: #ffffff;
+  font-size: 16px;
+  font-weight: 600;
+  margin-bottom: 14px;
+}
+
+.cta-section h2 {
+  color: #ffffff !important;
+  font-size: clamp(28px, 3vw, 44px);
+  font-weight: 700;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.cta-section p {
+  color: #cccccc !important;
+  margin-bottom: 0;
+  line-height: 1.7;
+}
+
+.cta-section .btn-cta {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  background: #ff0000 !important;
+  color: #ffffff !important;
+  border: 1px solid #ff0000 !important;
+  padding: 18px 32px;
+  border-radius: 50px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: transform 0.25s ease, background 0.25s ease;
+}
+
+.cta-section .btn-cta:hover {
+  background: #d90000 !important;
+  transform: scale(1.05);
+}
+
+/* =========================================
+   KAEVON — TARGETED TYPOGRAPHY AND COLOURS
+   ========================================= */
+
+/* Homepage hero label and red line */
+.hero-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: #111111 !important;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 500;
+  margin-bottom: 24px;
+}
+
+.hero-label .hero-line {
+  display: inline-block;
+  width: 40px;
+  height: 2px;
+  background-color: #ff0000 !important;
+  flex-shrink: 0;
+}
+
+/* Main homepage heading */
+.hero-heading {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-weight: 600;
+  line-height: 1.08;
+  letter-spacing: -0.5px;
+}
+
+/* Homepage introduction */
+.hero-description {
+  color: #111111 !important;
+}
+
+/* About section heading: Kaevon's purpose */
+
+/* Main section headings: consistent Cormorant Garamond font and red */
+#about .section-title h2,
+#services .section-title h2,
+#case-studies .section-title h2,
+#contact .section-title h2 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-weight: 600;
+}
+
+
+/* About section main heading */
+#about .content h3 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: 0;
+}
+
+/* About section paragraphs */
+#about .content p {
+  color: #111111 !important;
+}
+
+/* Keep the tick icons red and their text black */
+#about .content .check-list li {
+  color: #111111 !important;
+}
+
+#about .content .check-list li i {
+  color: #ff0000 !important;
+}
+
+/* Services section heading */
+#services .section-title h2 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+}
+
+/* CTA banner: preserve the black background and white text */
+.cta-section {
+  background: #0d0d0d !important;
+  color: #ffffff !important;
+}
+
+.cta-section h2 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ffffff !important;
+  font-weight: 600;
+  letter-spacing: 0;
+  line-height: 1.15;
+}
+
+.cta-section .cta-label {
+  color: #ffffff !important;
+}
+
+.cta-section p {
+  color: #cccccc !important;
+}
+
+/* Preserve the dark footer */
+#footer.footer.dark-background {
+  background-color: #0e0e10 !important;
+  color: #bfbfc6;
+}
+
+#footer.footer.dark-background h4,
+#footer.footer.dark-background .sitename {
+  color: #ffffff;
+}
+
+#footer.footer.dark-background a {
+  color: #bfbfc6;
+}
+
+#footer.footer.dark-background a:hover {
+  color: #ff0000;
+}
+
+/* Responsive hero typography */
+@media (max-width: 768px) {
+  .hero-heading {
+    font-size: 42px;
+  }
+
+  #about .content h3 {
+    font-size: 32px;
+  }
+
+  #services .section-title h2 {
+    font-size: 34px;
+  }
+
+  .cta-section h2 {
+    font-size: 34px;
+  }
+}
+
+/* ==========================================
+   KAEVON: CASE STUDY SIZE, COLOUR & SPACING
+   ========================================== */
+
+/* Remove unnecessary white space around case studies */
+#case-studies.portfolio.section {
+  padding-top: 32px !important;
+  padding-bottom: 12px !important;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+
+#case-studies .section-title {
+  margin-bottom: 16px !important;
+  padding-bottom: 0 !important;
+}
+
+#case-studies .case-carousel {
+  padding-top: 4px !important;
+  padding-bottom: 6px !important;
+  margin-bottom: 0 !important;
+}
+
+/* Make the scrolling rectangles larger */
+#case-studies .case-mini-card {
+  flex: 0 0 clamp(420px, 43vw, 580px);
+  min-height: 230px;
+  padding: 26px 28px;
+  gap: 18px;
+}
+
+/* Keep all card text black, not grey */
+#case-studies .case-mini-card strong,
+#case-studies .case-mini-summary {
+  color: #000000 !important;
+  opacity: 1 !important;
+}
+
+/* Display more summary text without changing its font size */
+#case-studies .case-mini-summary {
+  -webkit-line-clamp: 4;
+}
+
+/* Keep category labels and Read More red */
+#case-studies .case-mini-category,
+#case-studies .case-mini-read {
+  color: #ff0000 !important;
+}
+
+/* Reduce the gap before Contact */
+#contact.contact.section {
+  padding-top: 24px !important;
+  margin-top: 0 !important;
+}
+
+/* About section: use the available width without an image */
+#about .content {
+  width: 100%;
+  max-width: none;
+  margin: 0;
+}
+
+#about .content p,
+#about .content .check-list li {
+  color: #000000 !important;
+}
+
+/* Mobile layout */
+@media (max-width: 767px) {
+  #case-studies.portfolio.section {
+    padding-top: 28px !important;
+    padding-bottom: 12px !important;
+  }
+
+  #case-studies .case-mini-card {
+    flex-basis: min(88vw, 420px);
+    min-height: 210px;
+    padding: 20px;
+    gap: 14px;
+  }
+
+  #case-studies .case-mini-summary {
+    -webkit-line-clamp: 4;
+  }
+
+  #contact.contact.section {
+    padding-top: 24px !important;
+  }
+}
+
+/* About section: balanced, full-width layout */
+#about .about-wide-layout {
+  align-items: stretch;
+}
+
+#about .about-main-copy,
+#about .about-side-copy {
+  width: 100% !important;
+  max-width: none !important;
+  height: 100%;
+  margin: 0 !important;
+}
+
+/* Right column divider */
+#about .about-side-copy {
+  border-left: 2px solid #ff0000;
+  padding-left: 30px;
+}
+
+/* Keep all paragraph text black */
+#about .about-main-copy p,
+#about .about-side-copy p,
+#about .about-side-copy .check-list li {
+  color: #000000 !important;
+}
+
+/* Closing statement */
+
+/* Highlight the closing statement in red */
+#about .about-closing-line {
+  color: #ff0000 !important;
+  font-weight: 700;
+  margin-top: 22px;
+  margin-bottom: 22px;
+}
+
+
+/* Use the available width for the feature list */
+#about .about-side-copy .check-list {
+  width: 100%;
+  margin-top: 20px;
+  margin-bottom: 24px;
+  padding-left: 0;
+}
+
+#about .about-side-copy .check-list li {
+  display: flex;
+  align-items: flex-start;
+  gap: 10px;
+  padding: 7px 0;
+}
+
+#about .about-side-copy .check-list li i {
+  color: #ff0000 !important;
+  flex-shrink: 0;
+}
+
+/* Mobile layout */
+@media (max-width: 991px) {
+  #about .about-side-copy {
+    border-left: none;
+    border-top: 2px solid #ff0000;
+    padding-left: 0;
+    padding-top: 24px;
+  }
+}
+
+/* Force the About closing statement to red */
+#about .content p.about-closing-line {
+  color: #ff0000 !important;
+}
+
+
+/* ==========================================
+   ABOUT SECTION — REFINED ALIGNMENT
+   ========================================== */
+
+#about.about.section {
+  background: #ffffff !important;
+  padding: 56px 0 32px !important;
+}
+
+/* Keep the left and right columns aligned */
+#about .about-layout {
+  align-items: start;
+}
+
+#about .about-intro {
+  padding-right: 28px;
+}
+
+/* Red line and main heading */
+#about .about-purpose-heading::before {
+  width: 60px;
+  height: 2px;
+  background: #ff0000;
+  margin-bottom: 14px;
+}
+
+#about .about-purpose-heading h2 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.15;
+  margin: 0;
+}
+
+/* Red introductory statement */
+#about .about-intro h3 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-size: 34px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 16px 0 20px;
+}
+
+/* Black statement with the red vertical line */
+#about .about-intro p.about-closing-line {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #000000 !important;
+  font-size: 29px;
+  font-weight: 600;
+  line-height: 1.3;
+  border-left: 3px solid #ff0000;
+  padding: 5px 0 5px 22px;
+  margin: 0 0 30px;
+}
+
+/* Right-side content: align with the main heading */
+#about .about-details {
+  width: 100%;
+  padding-top: 17px;
+}
+
+#about .about-copy-grid {
+  --bs-gutter-x: 24px;
+  row-gap: 0;
+}
+
+#about .about-copy-grid > div {
+  display: flex;
+}
+
+#about .about-detail-block {
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  padding: 0 0 18px;
+  border-bottom: 1px solid #dedede;
+}
+
+/* Second row of content blocks */
+#about .about-copy-grid > div:nth-child(n+3) .about-detail-block {
+  padding: 18px 0 22px;
+  border-bottom: none;
+}
+
+/* Keep the existing body font size; tighten line spacing slightly */
+#about .about-detail-block p {
+  font-family: "Inter", sans-serif !important;
+  color: #000000 !important;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+  margin: 0;
+}
+
+/* Checklist separator and spacing */
+#about .about-benefits {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  column-gap: 28px;
+  row-gap: 14px;
+  width: 100%;
+  list-style: none;
+  margin: 0;
+  padding: 22px 0 0;
+  border-top: 1px solid #dedede;
+}
+
+#about .about-benefits li {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+  color: #000000 !important;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.5;
+  margin: 0;
+  padding: 0;
+}
+
+#about .about-benefits li i {
+  color: #ff0000 !important;
+  flex-shrink: 0;
+}
+
+/* Services link */
+#about .about-intro a.link-arrow {
+  color: #000000 !important;
+  font-weight: 700;
+  text-decoration: none;
+}
+
+#about .about-intro a.link-arrow i {
+  color: #ff0000 !important;
+}
+
+/* Responsive layout */
+@media (max-width: 991px) {
+  #about.about.section {
+    padding: 44px 0 30px !important;
+  }
+
+  #about .about-intro {
+    padding-right: 0;
+  }
+
+  #about .about-details {
+    padding-top: 0;
+  }
+
+  #about .about-copy-grid > div:nth-child(n+3) .about-detail-block {
+    padding-top: 18px;
+  }
+}
+
+@media (max-width: 767px) {
+  #about .about-purpose-heading h2 {
+    font-size: 38px;
+  }
+
+  #about .about-intro h3 {
+    font-size: 29px;
+  }
+
+  #about .about-intro p.about-closing-line {
+    font-size: 25px;
+  }
+
+  #about .about-benefits {
+    grid-template-columns: 1fr;
+  }
+
+  #about .about-copy-grid > div:nth-child(n+3) .about-detail-block {
+    padding-top: 0;
+    padding-bottom: 18px;
+    margin-bottom: 18px;
+    border-bottom: 1px solid #dedede;
+  }
+}
+
+/* ==========================================
+   HOMEPAGE ABOUT PREVIEW
+   ========================================== */
+
+.about-preview-section {
+  background: #ffffff !important;
+  padding: 76px 0 78px !important;
+}
+
+.about-preview-intro {
+  max-width: 560px;
+}
+
+.about-preview-rule {
+  display: block;
+  width: 60px;
+  height: 2px;
+  background: #ff0000;
+  margin-bottom: 16px;
+}
+
+.about-preview-intro h2 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-size: 48px;
+  font-weight: 600;
+  line-height: 1.1;
+  margin: 0 0 18px;
+}
+
+.about-preview-intro h3 {
+  font-family: "Cormorant Garamond", serif !important;
+  color: #ff0000 !important;
+  font-size: 32px;
+  font-weight: 500;
+  line-height: 1.2;
+  margin: 0;
+}
+
+.about-preview-content {
+  max-width: 100%;
+}
+
+.about-preview-description {
+  color: #000000 !important;
+  font-family: "Inter", sans-serif;
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0 0 20px;
+}
+
+.about-preview-pill-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 9px;
+  margin: 0 0 22px;
+}
+
+.about-preview-pill-list span {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(255, 0, 0, .28);
+  border-radius: 30px;
+  padding: 6px 14px;
+  color: #000000;
+  background: #ffffff;
+  font-family: "Inter", sans-serif;
+  font-size: 12px;
+  font-weight: 600;
+  line-height: 1.4;
+}
+
+.about-preview-quote {
+  border-left: 3px solid #ff0000;
+  margin: 0 0 24px;
+  padding: 3px 0 3px 18px;
+  color: #000000 !important;
+  font-family: "Cormorant Garamond", serif;
+  font-size: 25px;
+  font-weight: 600;
+  line-height: 1.3;
+}
+
+.about-preview-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 12px 24px;
+  border: 1px solid #ff0000;
+  border-radius: 40px;
+  background: #ff0000;
+  color: #ffffff !important;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: background .2s ease, transform .2s ease;
+}
+
+.about-preview-button:hover {
+  background: #d90000;
+  border-color: #d90000;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+@media (max-width: 991px) {
+  .about-preview-section {
+    padding: 58px 0 !important;
+  }
+
+  .about-preview-intro {
+    max-width: 680px;
+  }
+
+  .about-preview-intro h2 {
+    font-size: 43px;
+  }
+
+  .about-preview-intro h3 {
+    font-size: 30px;
+  }
+}
+
+@media (max-width: 575px) {
+  .about-preview-section {
+    padding: 44px 0 !important;
+  }
+
+  .about-preview-intro h2 {
+    font-size: 39px;
+  }
+
+  .about-preview-intro h3 {
+    font-size: 28px;
+  }
+
+  .about-preview-quote {
+    font-size: 23px;
+  }
+}
+
+
+  </style>
+</head>
+
+<body class="index-page">
+
+  <!-- Header -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Kaevon<span>.</span></h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="#hero" class="active">Home</a></li>
+          <li><a href="#about-preview">About</a></li>
+          <li><a href="#services">Services</a></li>
+          <li><a href="#case-studies">Testimonials</a></li>
+          <li><a href="#contact">Contact</a></li>
+        </ul>
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a href="#contact" class="btn-cta d-none d-xl-inline-flex">
+        Book a Free Audit
+      </a>
+
+    </div>
+  </header>
+
+  <main class="main">
+
+    <!-- Home Section -->
+    <section id="hero" class="hero section">
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row align-items-center gy-5">
+
+          <div class="col-lg-7">
+            <div class="hero-content">
+
+              <div class="hero-label">
+                <span class="hero-line"></span>
+                <span>Agentic Commerce studio</span>
+              </div>
+
+              <h1 class="hero-heading">
+                Great businesses run on great engines. We build yours.
+              </h1>
+
+              <p class="hero-description">
+                 Beneath every seamless experience is a system built with intent. Kaevon crafts the commerce, intelligence and automation that make it run: precise, connected and always one step ahead.
+              </p>
+
+              <div class="cta-row">
+                <a href="#contact" class="btn-pill">Let's Build Together</a>
+
+                <a href="#services" class="link-arrow">
+                  Explore Our Services <i class="bi bi-arrow-right"></i>
+                </a>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-5">
+            <div class="hero-visual">
+
+              <img src="assets/img/about/about-portrait-6.webp"
+                   class="img-fluid"
+                   alt="Team collaborating on intelligent business solutions">
+
+              <div class="floating-card" data-aos="fade-left" data-aos-delay="300">
+                <i class="bi bi-stars"></i>
+                <div class="card-text">
+                  <span class="value">Built for What's Next</span>
+                  <span class="label">AI, software and automation</span>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- End Home Section -->
+
+
+    
+
+
+<!-- About Section -->
+
+<!-- About Preview Section -->
+<section id="about-preview" class="about-preview-section section">
+  <div class="container">
+    <div class="row align-items-center gy-4">
+
+      <!-- Left: Introduction -->
+      <div class="col-lg-5">
+        <div class="about-preview-intro">
+          <span class="about-preview-rule"></span>
+
+          <h2>Kaevon's purpose</h2>
+
+          <h3>
+            A team that starts with how your business runs,
+            not with a tool.
+          </h3>
+        </div>
+      </div>
+
+      <!-- Right: Short introduction -->
+      <div class="col-lg-7">
+        <div class="about-preview-content">
+
+          <p class="about-preview-description">
+            Every business runs on people, processes and software.
+            As it grows, the gaps between them widen. We close those
+            gaps, designing every piece to work as part of one system.
+          </p>
+
+          <div class="about-preview-pill-list">
+            <span>Commerce</span>
+            <span>Intelligent Agents</span>
+            <span>Product Development</span>
+            <span>Automation</span>
+          </div>
+
+          <blockquote class="about-preview-quote">
+            A tool waits to be used. A system never stops working.
+          </blockquote>
+
+          <a href="about.html" class="about-preview-button">
+            Discover Our Purpose
+            <i class="bi bi-arrow-right"></i>
+          </a>
+
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End About Preview Section -->
+
+
+
+
+
+
+    <!-- Services Section -->
+    <section id="services" class="services section light-background">
+
+      <div class="container section-title" data-aos="fade-up">
+        <div class="row align-items-end gy-3">
+
+          <div class="col-lg-7">
+            <h2>What We Do</h2>
+          </div>
+
+        
+
+        </div>
+      </div>
+
+      <div class="container">
+        <div class="row gy-4">
+
+          <!-- Service 01 -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="100">
+            <div class="service-item">
+
+              <div class="item-top">
+                <i class="bi bi-cart-check"></i>
+                <span class="index">01</span>
+              </div>
+
+              <h4><a href="agentic-commerce.html">Agentic Commerce</a></h4>
+
+              <ul class="service-list">
+                <li><i class="bi bi-check2"></i> Ecommerce Platform Development</li>
+                <li><i class="bi bi-check2"></i> AI Customer Support Agent</li>
+                <li><i class="bi bi-check2"></i> AI Shopping Agent</li>
+                <li><i class="bi bi-check2"></i> Cart Recovery and Retention System</li>
+                <li><i class="bi bi-check2"></i> Inventory Forecasting and Automation</li>
+                <li><i class="bi bi-check2"></i> Order Tracking and COD Confirmation</li>
+                <li><i class="bi bi-check2"></i> Pricing Optimisation Agent</li>
+                <li><i class="bi bi-check2"></i> Marketing and Ad Performance Agent</li>
+              </ul>
+
+              <a href="agentic-commerce.html" class="read-more">
+                Learn More <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Service 02 -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="service-item">
+
+              <div class="item-top">
+                <i class="bi bi-cpu"></i>
+                <span class="index">02</span>
+              </div>
+
+              <h4><a href="ai-systems.html">AI Systems and Agents</a></h4>
+
+              <ul class="service-list">
+                <li><i class="bi bi-check2"></i> Customer Support Agent</li>
+                <li><i class="bi bi-check2"></i> Sales and Lead Qualification Agent</li>
+                <li><i class="bi bi-check2"></i> Voice AI and AI Receptionist</li>
+                <li><i class="bi bi-check2"></i> Internal Knowledge and Co-Pilot System</li>
+                <li><i class="bi bi-check2"></i> Custom AI Agent Development</li>
+                <li><i class="bi bi-check2"></i> RAG and Generative AI Systems</li>
+              </ul>
+
+              <a href="ai-systems.html" class="read-more">
+                Learn More <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Service 03 -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="300">
+            <div class="service-item">
+
+              <div class="item-top">
+                <i class="bi bi-code-slash"></i>
+                <span class="index">03</span>
+              </div>
+
+              <h4><a href="product-development.html">Product Development</a></h4>
+
+              <ul class="service-list">
+                <li><i class="bi bi-check2"></i> Startup MVP Development</li>
+                <li><i class="bi bi-check2"></i> SaaS Platform Development</li>
+                <li><i class="bi bi-check2"></i> Web Applications</li>
+                <li><i class="bi bi-check2"></i> Mobile Applications</li>
+                <li><i class="bi bi-check2"></i> Client Portals and Dashboards</li>
+              </ul>
+
+              <a href="product-development.html" class="read-more">
+                Learn More <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </div>
+          </div>
+
+          <!-- Service 04 -->
+          <div class="col-lg-3 col-md-6" data-aos="fade-up" data-aos-delay="400">
+            <div class="service-item">
+
+              <div class="item-top">
+                <i class="bi bi-diagram-3"></i>
+                <span class="index">04</span>
+              </div>
+
+              <h4><a href="business-automation.html">Business Automation</a></h4>
+
+              <ul class="service-list">
+                <li><i class="bi bi-check2"></i> Workflow Automation</li>
+                <li><i class="bi bi-check2"></i> CRM Automation</li>
+                <li><i class="bi bi-check2"></i> Email and Outreach Automation</li>
+                <li><i class="bi bi-check2"></i> Document Processing Automation</li>
+                <li><i class="bi bi-check2"></i> Internal Operations Automation</li>
+                <li><i class="bi bi-check2"></i> System and API Integrations</li>
+              </ul>
+
+              <a href="business-automation.html" class="read-more">
+                Learn More <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- End Services Section -->
+    
+<!-- Ready When You Are CTA Section -->
+<section class="cta-section">
+  <div class="container" data-aos="fade-up">
+    <div class="row align-items-center gy-4">
+
+      <div class="col-lg-8">
+        <span class="cta-label">Ready when you are</span>
+
+        <h2>
+          Show us what’s holding you back. We’ll engineer the way through.
+        </h2>
+
+        <p>
+          One conversation. A clear view of what’s possible.
+          No obligation beyond that.
+        </p>
+      </div>
+
+      <div class="col-lg-4 text-lg-end">
+        <a href="#contact" class="btn-cta">
+          Let’s Map It Out <i class="bi bi-arrow-right"></i>
+        </a>
+      </div>
+
+    </div>
+  </div>
+</section>
+<!-- End Ready When You Are CTA Section -->
+
+
+
+<!-- Solutions in Action / Case Studies -->
+<section id="case-studies" class="portfolio section">
+
+  <div class="container section-title" data-aos="fade-up">
+    <div class="row align-items-end gy-3">
+      <div class="col-lg-7">
+        <h2>Solutions in Action</h2>
+      </div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="case-carousel" aria-label="Featured client case studies">
+      <div class="case-carousel-track">
+
+        <!-- Case Study 01: Constructra -->
+        <a class="case-mini-card" href="portfolio-details.html">
+          <span class="case-mini-icon">
+            <i class="bi bi-building" aria-hidden="true"></i>
+          </span>
+          <span class="case-mini-copy">
+            <span class="case-mini-category">Construction Operations Platform · SaaS</span>
+            <strong>Constructra</strong>
+            <span class="case-mini-summary">
+              Founded by Cesar Bullon. A unified platform connecting
+              construction estimates, budgets, schedules, subcontractors,
+              documents, invoices and payment draw reviews.
+            </span>
+            <span class="case-mini-read">
+              Read More <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </span>
+          </span>
+        </a>
+
+        <!-- Case Study 02: Maruti Solutions -->
+        <a class="case-mini-card" href="portfolio-details.html">
+          <span class="case-mini-icon">
+            <i class="bi bi-telephone-inbound" aria-hidden="true"></i>
+          </span>
+          <span class="case-mini-copy">
+            <span class="case-mini-category">AI Receptionist · Commerce Automation</span>
+            <strong>Maruti Solutions</strong>
+            <span class="case-mini-summary">
+              Product-price enquiries and phone orders streamlined with
+              database-connected AI and WhatsApp payment links.
+            </span>
+            <span class="case-mini-read">
+              Read More <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </span>
+          </span>
+        </a>
+
+        <!-- Case Study 03: The Barber Shop CA -->
+        <a class="case-mini-card" href="portfolio-details.html">
+          <span class="case-mini-icon">
+            <i class="bi bi-calendar2-check" aria-hidden="true"></i>
+          </span>
+          <span class="case-mini-copy">
+            <span class="case-mini-category">AI Receptionist · WhatsApp Automation</span>
+            <strong>The Barber Shop CA</strong>
+            <span class="case-mini-summary">
+              Automated calls, appointment availability, WhatsApp bookings
+              and payments to help reduce missed appointments.
+            </span>
+            <span class="case-mini-read">
+              Read More <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </span>
+          </span>
+        </a>
+
+        <!-- Case Study 04: Cox Automotive -->
+        <a class="case-mini-card" href="portfolio-details.html">
+          <span class="case-mini-icon">
+            <i class="bi bi-gear-wide-connected" aria-hidden="true"></i>
+          </span>
+          <span class="case-mini-copy">
+            <span class="case-mini-category">Agentic AI · Workflow Automation</span>
+            <strong>Cox Automotive</strong>
+            <span class="case-mini-summary">
+              An AI workflow that gathers and analyses vehicle data,
+              reducing repair-estimate work from 8–48 hours to around
+              30 minutes.
+            </span>
+            <span class="case-mini-read">
+              Read More <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </span>
+          </span>
+        </a>
+
+        <!-- Case Study 05: Fabletics -->
+        <a class="case-mini-card" href="portfolio-details.html">
+          <span class="case-mini-icon">
+            <i class="bi bi-headset" aria-hidden="true"></i>
+          </span>
+          <span class="case-mini-copy">
+            <span class="case-mini-category">AI Customer Support · Intelligent Automation</span>
+            <strong>Fabletics</strong>
+            <span class="case-mini-summary">
+              AI-powered support for order, subscription, return and
+              cancellation enquiries, with account-aware actions.
+            </span>
+            <span class="case-mini-read">
+              Read More <i class="bi bi-arrow-up-right" aria-hidden="true"></i>
+            </span>
+          </span>
+        </a>
+
+      </div>
+    </div>
+  </div>
+
+</section>
+<!-- End Solutions in Action Section -->
+
+
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact section">
+
+      <div class="container section-title" data-aos="fade-up">
+        <div class="row align-items-end gy-3">
+
+          <div class="col-lg-7">
+            <h2>Let's Talk</h2>
+          </div>
+
+          <div class="col-lg-5">
+          </div>
+
+        </div>
+      </div>
+
+      <div class="container" data-aos="fade-up" data-aos-delay="100">
+        <div class="row gy-5">
+
+          <div class="col-lg-5">
+            <div class="contact-info">
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="200">
+                <i class="bi bi-geo-alt"></i>
+                <div class="info-text">
+                  <h5>Studio</h5>
+                  <p>1428 Elm Street, Denver, CO 80202</p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="250">
+                <i class="bi bi-telephone"></i>
+                <div class="info-text">
+                  <h5>Call Us</h5>
+                  <p>+1 (555) 348-9021</p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="300">
+                <i class="bi bi-envelope"></i>
+                <div class="info-text">
+                  <h5>Email</h5>
+                  <p>hello@example.com</p>
+                </div>
+              </div>
+
+              <div class="info-item" data-aos="fade-up" data-aos-delay="350">
+                <i class="bi bi-clock"></i>
+                <div class="info-text">
+                  <h5>Working Hours</h5>
+                  <p>Monday–Friday, 9AM–6PM</p>
+                </div>
+              </div>
+
+            </div>
+          </div>
+
+          <div class="col-lg-7">
+            <form action="forms/contact.php"
+                  method="post"
+                  class="php-email-form"
+                  data-aos="fade-up"
+                  data-aos-delay="200">
+
+              <div class="row gy-4">
+
+                <div class="col-md-6">
+                  <input type="text"
+                         name="name"
+                         class="form-control"
+                         placeholder="Your Name"
+                         required
+                         autocomplete="name">
+                </div>
+
+                <div class="col-md-6">
+                  <input type="email"
+                         name="email"
+                         class="form-control"
+                         placeholder="Your Email"
+                         required
+                         autocomplete="email">
+                </div>
+
+                <div class="col-12">
+                  <input type="text"
+                         name="subject"
+                         class="form-control"
+                         placeholder="Subject"
+                         required>
+                </div>
+
+                <div class="col-12">
+                  <textarea name="message"
+                            rows="6"
+                            class="form-control"
+                            placeholder="Tell us about your project"
+                            required></textarea>
+                </div>
+
+                <div class="col-12">
+                  <div class="loading">Loading</div>
+                  <div class="error-message"></div>
+                  <div class="sent-message">
+                    Your message has been sent. Thank you!
+                  </div>
+                </div>
+
+                <div class="col-12">
+                  <button type="submit" class="btn-pill">
+                    Send Message <i class="bi bi-arrow-right"></i>
+                  </button>
+                </div>
+
+              </div>
+            </form>
+          </div>
+
+        </div>
+      </div>
+    </section>
+    <!-- End Contact Section -->
+
+  </main>
+
+
+  <footer id="footer" class="footer dark-background">  <!-- Main Footer -->
+    <div class="container footer-top">
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6 footer-about">
+
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Kaevon<span class="dot">.</span></span>
+          </a>
+
+          <p>
+            AI systems, custom software, and business automation designed
+            to help teams work smarter and grow with confidence.
+          </p>
+
+          
+<div class="social-links d-flex mt-4">
+  <a href="https://www.instagram.com/kaevon.ai?exln=anRqdHlrd2dsYWN1"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="Instagram">
+    <i class="bi bi-instagram"></i>
+  </a>
+
+  <a href="https://www.linkedin.com/company/kaevon/"
+     target="_blank"
+     rel="noopener noreferrer"
+     aria-label="LinkedIn">
+    <i class="bi bi-linkedin"></i>
+  </a>
+</div>
+
+
+        </div>
+
+        <div class="col-lg-2 col-md-3 col-6 footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="#hero">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="portfolio-details.html">Testimonials</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 col-6 footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="agentic-commerce.html">Agentic Commerce</a></li>
+            <li><a href="ai-systems.html">AI Systems and Agents</a></li>
+            <li><a href="product-development.html">Product Development</a></li>
+            <li><a href="business-automation.html">Business Automation</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-contact">
+          <h4>Get in Touch</h4>
+          <a href="mailto:hello@example.com" class="email-link">hello@example.com</a>
+          <p class="phone">+1 (555) 348-9021</p>
+          <p class="address">1428 Elm Street, Denver, CO 80202</p>
+        </div>
+
+      </div>
+    </div>
+
+    <div class="container copyright text-center mt-4">
+      <p>
+        © <span>Copyright</span>
+        <strong class="px-1 sitename">Kaevon</strong>
+        <span>All Rights Reserved</span>
+      </p>
+    </div>
+
+  </footer>
+
+
+  <!-- Scroll Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/php-email-form/validate.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+  <script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+  <script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+  <script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+  <script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+  <script src="assets/js/main.js"></script>
+  
+<script>
+  document.querySelectorAll('.case-carousel-track').forEach((track) => {
+    if (track.dataset.loopReady === 'true') return;
+
+    const originalCards = Array.from(track.children);
+
+    originalCards.forEach((card) => {
+      track.appendChild(card.cloneNode(true));
+    });
+
+    track.dataset.loopReady = 'true';
+  });
+</script>
+
+</body>
+</html>

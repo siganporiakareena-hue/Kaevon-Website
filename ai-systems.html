@@ -1,0 +1,336 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>AI Systems and Agents | Kaevon</title>
+  <meta name="description" content="Custom AI agents, RAG-powered business knowledge systems, voice receptionists, and generative AI solutions by Kaevon.">
+
+  <link href="assets/img/kaevon-favicon.png" rel="icon" type="image/png">
+  <link href="assets/img/kaevon-favicon.png" rel="apple-touch-icon">
+
+  <link href="https://fonts.googleapis.com" rel="preconnect">
+  <link href="https://fonts.gstatic.com" rel="preconnect" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@100;200;300;400;500;600;700;800;900&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+  <link href="assets/vendor/glightbox/css/glightbox.min.css" rel="stylesheet">
+  <link href="assets/vendor/swiper/swiper-bundle.min.css" rel="stylesheet">
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+    /* AI Systems and Agents page styling */
+    .service-details-page {
+      color: #000000;
+    }
+
+    /* Main page title */
+    .service-details-page .page-title .heading h1 {
+      font-family: "Cormorant Garamond", serif !important;
+      color: #000000 !important;
+      font-weight: 600;
+    }
+
+    /* Remove the small tagline beneath the page title */
+    .service-details-page .page-title .heading p {
+      display: none !important;
+    }
+
+    /* Hide the small service-number label */
+    .service-details-page .intro-content > .kicker {
+      display: none !important;
+    }
+
+    /* Main introductory heading */
+    .service-details-page .intro-content > h3 {
+      font-family: "Cormorant Garamond", serif !important;
+      color: #ff0000 !important;
+      font-weight: 600;
+      line-height: 1.15;
+    }
+
+    /* Introductory paragraphs: one size larger, solid black */
+    .service-details-page .intro-content > p {
+      color: #000000 !important;
+      font-size: 17px;
+      line-height: 1.8;
+      opacity: 1 !important;
+    }
+
+    /* Bold emphasis within the introductory copy */
+    .service-details-page .intro-content > p strong {
+      color: #000000 !important;
+      font-weight: 700;
+    }
+
+    /* Benefit list */
+    .service-details-page .benefit-list li {
+      color: #000000 !important;
+      font-size: 17px;
+      opacity: 1 !important;
+    }
+
+    .service-details-page .benefit-list li i {
+      color: #ff0000 !important;
+    }
+
+    /* Section and card headings */
+    .service-details-page .block-heading,
+    .service-details-page .process-step h5 {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+
+    /* Card descriptions */
+    .service-details-page .process-step p {
+      color: #000000 !important;
+      font-size: 16px;
+      opacity: 1 !important;
+    }
+
+    /* Existing red CTA button */
+    .service-details-page .btn-pill {
+      background-color: #ff0000;
+      border-color: #ff0000;
+      color: #ffffff !important;
+      opacity: 1 !important;
+    }
+
+    .service-details-page .btn-pill:hover {
+      background-color: #d90000;
+      border-color: #d90000;
+      color: #ffffff !important;
+    }
+
+    /* Other service links */
+    .service-details-page .chip {
+      color: #000000 !important;
+      opacity: 1 !important;
+    }
+
+    /* Footer: white text on its existing dark background */
+    .service-details-page #footer,
+    .service-details-page #footer p,
+    .service-details-page #footer h2,
+    .service-details-page #footer h4,
+    .service-details-page #footer a,
+    .service-details-page #footer .sitename {
+      color: #ffffff !important;
+      opacity: 1 !important;
+    }
+
+    .service-details-page #footer .dot,
+    .service-details-page #footer .sitename > span {
+      color: #ff0000 !important;
+    }
+
+    /* Mobile adjustments */
+    @media (max-width: 768px) {
+      .service-details-page .intro-content > p,
+      .service-details-page .benefit-list li {
+        font-size: 17px;
+      }
+    }
+  </style>
+</head>
+
+<body class="service-details-page">
+
+<header id="header" class="header d-flex align-items-center sticky-top">
+  <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+    <a href="index.html" class="logo d-flex align-items-center">
+      <h1 class="sitename">Kaevon<span>.</span></h1>
+    </a>
+
+    <nav id="navmenu" class="navmenu">
+      <ul>
+        <li><a href="index.html#hero">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="index.html#services" class="active">Services</a></li>
+        <li><a href="index.html#case-studies">Testimonials</a></li>
+        <li><a href="index.html#contact">Contact</a></li>
+      </ul>
+      <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+    </nav>
+
+    <a href="index.html#contact" class="btn-cta d-none d-xl-inline-flex">Start a Project</a>
+
+  </div>
+</header>
+
+<main class="main">
+
+  <div class="page-title" data-aos="fade">
+    <div class="heading">
+      <div class="container">
+
+        <nav class="breadcrumbs">
+          <ol>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li class="current">AI Systems and Agents</li>
+          </ol>
+        </nav>
+
+        <h1>AI Systems and Agents</h1>
+
+      </div>
+    </div>
+  </div>
+
+  <section class="service-details section">
+    <div class="container" data-aos="fade-up" data-aos-delay="100">
+
+      <div class="row gy-5 align-items-center">
+
+        <div class="col-lg-5">
+          <div class="intro-content">
+
+            <h3>A brain built on your knowledge. Agents built to act on it.</h3>
+
+            <p>
+              Every intelligent system is only as good as what it knows. So Kaevon starts with the foundations: how your business operates, where its knowledge lives and which conversations matter most. Using retrieval-augmented generation (RAG), we turn your documents, policies, product data and records into a single business brain. Every agent draws from it, so its answers are grounded in your facts, not guesswork.
+            </p>
+
+            <p>
+              From that brain, we deploy agents with distinct roles. <strong>Support agents</strong> resolve queries across your website, WhatsApp and email, and escalate with full context when needed. <strong>Sales agents</strong> qualify every lead and book the next step. <strong>Voice receptionists</strong> answer calls, handle enquiries and schedule appointments in a natural voice. <strong>Internal co-pilots</strong> give your team instant, sourced answers from your own knowledge base. And where your workflows demand something entirely your own, we engineer <strong>custom agents and generative AI systems</strong> built precisely around them.
+            </p>
+
+            <a href="index.html#contact" class="btn-pill">
+              Discuss Your AI Project <i class="bi bi-arrow-right"></i>
+            </a>
+
+          </div>
+        </div>
+
+        <div class="col-lg-7">
+          <img
+            src="assets/img/services/services-4.webp"
+            class="img-fluid intro-image"
+            alt="Custom AI systems, business knowledge, and intelligent agents">
+        </div>
+
+      </div>
+
+      <div class="process-block">
+
+        <h4 class="block-heading">What we can build</h4>
+
+        <div class="row gy-4">
+
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step">
+              <span class="step-number">01</span>
+              <h5>Knowledge Systems (RAG)</h5>
+              <p>Connect documents, policies, product information, and business records into a knowledge base that grounds AI responses in your own information.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step">
+              <span class="step-number">02</span>
+              <h5>Support and Sales Agents</h5>
+              <p>Resolve customer queries, qualify leads, answer product questions, and move conversations toward the right next step.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step">
+              <span class="step-number">03</span>
+              <h5>Voice Receptionists</h5>
+              <p>Answer calls, manage enquiries, and schedule appointments through natural voice interactions.</p>
+            </div>
+          </div>
+
+          <div class="col-lg-3 col-md-6">
+            <div class="process-step">
+              <span class="step-number">04</span>
+              <h5>Custom AI Co-pilots</h5>
+              <p>Give teams sourced answers and build custom AI agents around the workflows and decisions unique to your business.</p>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+      <div class="other-services" data-aos="fade-up">
+
+        <h4 class="block-heading">Explore other services</h4>
+
+        <div class="chip-row">
+          <a href="agentic-commerce.html" class="chip">Agentic Commerce</a>
+          <a href="product-development.html" class="chip">Product Development</a>
+          <a href="business-automation.html" class="chip">Business Automation</a>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer id="footer" class="footer dark-background">
+
+
+  <div class="container footer-top">
+    <div class="row gy-4">
+
+      <div class="col-lg-6 footer-about">
+        <a href="index.html" class="logo d-flex align-items-center">
+          <span class="sitename">Kaevon<span class="dot">.</span></span>
+        </a>
+        <p>AI systems, custom software, and business automation designed to help teams work smarter and grow with confidence.</p>
+      </div>
+
+      <div class="col-lg-3 col-6 footer-links">
+        <h4>Explore</h4>
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+      </div>
+
+      <div class="col-lg-3 col-6 footer-links">
+        <h4>Services</h4>
+        <ul>
+          <li><a href="agentic-commerce.html">Agentic Commerce</a></li>
+          <li><a href="ai-systems.html">AI Systems and Agents</a></li>
+          <li><a href="product-development.html">Product Development</a></li>
+          <li><a href="business-automation.html">Business Automation</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </div>
+
+  <div class="container copyright text-center mt-4">
+    <p>© <strong class="px-1 sitename">Kaevon</strong> All Rights Reserved</p>
+  </div>
+
+</footer>
+
+<a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+  <i class="bi bi-arrow-up-short"></i>
+</a>
+
+<div id="preloader"></div>
+
+<script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="assets/vendor/php-email-form/validate.js"></script>
+<script src="assets/vendor/aos/aos.js"></script>
+<script src="assets/vendor/imagesloaded/imagesloaded.pkgd.min.js"></script>
+<script src="assets/vendor/isotope-layout/isotope.pkgd.min.js"></script>
+<script src="assets/vendor/glightbox/js/glightbox.min.js"></script>
+<script src="assets/vendor/purecounter/purecounter_vanilla.js"></script>
+<script src="assets/vendor/swiper/swiper-bundle.min.js"></script>
+<script src="assets/js/main.js"></script>
+
+</body>
+</html>

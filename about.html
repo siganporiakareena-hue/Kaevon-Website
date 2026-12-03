@@ -1,0 +1,552 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>About | Kaevon</title>
+
+  <meta name="description" content="Discover Kaevon's purpose and approach to building intelligent business systems.">
+
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&family=Cormorant+Garamond:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+  <!-- Vendor CSS -->
+  <link href="assets/vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+  <link href="assets/vendor/bootstrap-icons/bootstrap-icons.css" rel="stylesheet">
+  <link href="assets/vendor/aos/aos.css" rel="stylesheet">
+
+  <!-- Main CSS -->
+  <link href="assets/css/main.css" rel="stylesheet">
+
+  <style>
+
+    body {
+      font-family: "Inter", sans-serif;
+      color: #000000;
+      background: #ffffff;
+    }
+
+    /* HEADER */
+    .header {
+      background: #ffffff;
+    }
+
+    .sitename {
+      color: #000000 !important;
+      font-weight: 700;
+    }
+
+    .sitename span {
+      color: #ff0000 !important;
+    }
+
+    .navmenu a {
+      color: #000000 !important;
+    }
+
+    .navmenu a:hover,
+    .navmenu a.active {
+      color: #ff0000 !important;
+    }
+    
+/* Header Book a Free Audit button */
+#header .btn-getstarted {
+  display: inline-flex !important;
+  align-items: center;
+  justify-content: center;
+  background: #ff0000 !important;
+  color: #ffffff !important;
+  padding: 15px 28px !important;
+  border: none !important;
+  border-radius: 40px !important;
+  font-family: "Inter", sans-serif;
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.5;
+  text-decoration: none;
+  white-space: nowrap;
+  transition: all 0.25s ease;
+}
+
+#header .btn-getstarted:hover {
+  background: #d90000 !important;
+  color: #ffffff !important;
+  transform: translateY(-2px);
+}
+
+    /* ABOUT SECTION */
+    .about-page-section {
+      background: #ffffff;
+      padding: 80px 0 85px;
+      min-height: 70vh;
+      display: flex;
+      align-items: center;
+    }
+
+    .about-layout {
+      align-items: center;
+    }
+
+    /* LEFT COLUMN */
+    .about-intro {
+      padding-right: 25px;
+    }
+
+    .about-purpose-heading::before {
+      content: "";
+      display: block;
+      width: 60px;
+      height: 2px;
+      background: #ff0000;
+      margin-bottom: 17px;
+    }
+
+    .about-purpose-heading h1 {
+      font-family: "Cormorant Garamond", serif;
+      color: #ff0000;
+      font-size: 48px;
+      font-weight: 600;
+      line-height: 1.15;
+      margin-bottom: 20px;
+    }
+
+    .about-intro h2 {
+      font-family: "Cormorant Garamond", serif;
+      color: #ff0000;
+      font-size: 34px;
+      font-weight: 500;
+      line-height: 1.2;
+      margin-bottom: 32px;
+    }
+
+    .about-closing-line {
+      font-family: "Cormorant Garamond", serif;
+      font-size: 29px;
+      font-weight: 600;
+      line-height: 1.3;
+      color: #000000;
+      border-left: 3px solid #ff0000;
+      padding: 5px 0 5px 22px;
+      margin-bottom: 30px;
+    }
+
+    .about-service-link {
+      display: inline-flex;
+      align-items: center;
+      gap: 10px;
+      color: #000000;
+      font-size: 16px;
+      font-weight: 700;
+      text-decoration: none;
+    }
+
+    .about-service-link i {
+      color: #ff0000;
+    }
+
+    .about-service-link:hover {
+      color: #ff0000;
+    }
+
+    /* RIGHT COLUMN */
+    .about-details {
+      padding-top: 5px;
+    }
+
+    .about-copy-grid {
+      --bs-gutter-x: 24px;
+      row-gap: 0;
+    }
+
+    .about-detail-block {
+      height: 100%;
+      min-height: 150px;
+      padding: 0 0 20px;
+      border-bottom: 1px solid #dedede;
+    }
+
+    .about-copy-grid > div:nth-child(n+3) .about-detail-block {
+      padding-top: 18px;
+      padding-bottom: 22px;
+      border-bottom: none;
+    }
+
+    .about-detail-block p {
+      font-family: "Inter", sans-serif;
+      font-size: 16px;
+      font-weight: 400;
+      line-height: 1.7;
+      color: #000000;
+      margin: 0;
+    }
+
+    /* CHECKLIST */
+    .about-benefits {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      column-gap: 28px;
+      row-gap: 16px;
+      list-style: none;
+      padding: 25px 0 0;
+      margin: 0;
+      border-top: 1px solid #dedede;
+    }
+
+    .about-benefits li {
+      display: flex;
+      align-items: flex-start;
+      gap: 12px;
+      color: #000000;
+      font-size: 16px;
+      line-height: 1.5;
+      margin: 0;
+    }
+
+    .about-benefits li i {
+      color: #ff0000;
+      flex-shrink: 0;
+    }
+
+    /* FOOTER */
+    #footer.footer {
+      background: #0e0e10;
+      color: #ffffff;
+    }
+
+    #footer .sitename {
+      color: #ffffff !important;
+    }
+
+    #footer .sitename span {
+      color: #ff0000 !important;
+    }
+
+    #footer h4,
+    #footer p,
+    #footer a {
+      color: #ffffff;
+    }
+
+    #footer a:hover {
+      color: #ff0000;
+    }
+
+    /* RESPONSIVE */
+    @media (max-width: 991px) {
+
+      .about-page-section {
+        padding: 60px 0;
+      }
+
+      .about-intro {
+        padding-right: 0;
+      }
+
+      .about-details {
+        padding-top: 15px;
+      }
+
+      .about-detail-block {
+        min-height: 0;
+      }
+
+    }
+
+    @media (max-width: 767px) {
+
+      .about-page-section {
+        padding: 45px 0;
+      }
+
+      .about-purpose-heading h1 {
+        font-size: 40px;
+      }
+
+      .about-intro h2 {
+        font-size: 29px;
+      }
+
+      .about-closing-line {
+        font-size: 25px;
+      }
+
+      .about-copy-grid > div:nth-child(n+3) .about-detail-block {
+        padding-top: 18px;
+        padding-bottom: 18px;
+        border-bottom: 1px solid #dedede;
+      }
+
+      .about-benefits {
+        grid-template-columns: 1fr;
+      }
+
+    }
+
+  </style>
+
+</head>
+
+<body class="index-page">
+
+  <!-- HEADER -->
+  <header id="header" class="header d-flex align-items-center sticky-top">
+
+    <div class="container-fluid container-xl position-relative d-flex align-items-center justify-content-between">
+
+      <a href="index.html" class="logo d-flex align-items-center">
+        <h1 class="sitename">Kaevon<span>.</span></h1>
+      </a>
+
+      <nav id="navmenu" class="navmenu">
+        <ul>
+          <li><a href="index.html#hero">Home</a></li>
+          <li><a href="about.html" class="active">About</a></li>
+          <li><a href="index.html#services">Services</a></li>
+          <li><a href="portfolio-details.html">Testimonials</a></li>
+          <li><a href="index.html#contact">Contact</a></li>
+        </ul>
+
+        <i class="mobile-nav-toggle d-xl-none bi bi-list"></i>
+      </nav>
+
+      <a href="index.html#contact" class="btn-getstarted d-none d-xl-inline-flex">
+        Book a Free Audit
+      </a>
+
+    </div>
+
+  </header>
+
+  <main>
+
+    <!-- ABOUT CONTENT -->
+    <section class="about-page-section">
+
+      <div class="container">
+
+        <div class="row gy-4 about-layout">
+
+          <!-- LEFT COLUMN -->
+          <div class="col-lg-5">
+
+            <div class="about-intro">
+
+              <div class="about-purpose-heading">
+                <h1>Kaevon's purpose</h1>
+              </div>
+
+              <h2>
+                A team that starts with how your business runs,
+                not with a tool.
+              </h2>
+
+              <p class="about-closing-line">
+                A tool waits to be used. A system never stops working.
+              </p>
+
+              <a href="index.html#services" class="about-service-link">
+                Explore Our Services
+                <i class="bi bi-arrow-right"></i>
+              </a>
+
+            </div>
+
+          </div>
+
+          <!-- RIGHT COLUMN -->
+          <div class="col-lg-7">
+
+            <div class="about-details">
+
+              <div class="row about-copy-grid">
+
+                <div class="col-md-6">
+                  <div class="about-detail-block">
+                    <p>
+                      Every business runs on people, processes and
+                      software. As it grows, the gaps between them widen.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="about-detail-block">
+                    <p>
+                      We close those gaps. Across commerce, intelligent
+                      agents, product development and automation, we
+                      design every piece to work as part of one system,
+                      so the business runs on a structure it truly requires.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="about-detail-block">
+                    <p>
+                      We're builders first. Every engagement starts with
+                      how your business actually operates; what we build
+                      comes after that, never before.
+                    </p>
+                  </div>
+                </div>
+
+                <div class="col-md-6">
+                  <div class="about-detail-block">
+                    <p>
+                      Commerce, intelligent agents, product development
+                      and automation: four disciplines, held to one
+                      standard. Built with care, integrated into
+                      everything around it, and kept in motion long
+                      after launch.
+                    </p>
+                  </div>
+                </div>
+
+              </div>
+
+              <!-- CHECKLIST -->
+              <ul class="about-benefits">
+
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>Purpose-driven solutions built around real business needs</span>
+                </li>
+
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>AI and automation where they create meaningful value</span>
+                </li>
+
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>Scalable systems that evolve with your business</span>
+                </li>
+
+                <li>
+                  <i class="bi bi-check2"></i>
+                  <span>A focus on efficiency, usability, and business impact</span>
+                </li>
+
+              </ul>
+
+            </div>
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </section>
+
+  </main>
+
+  <!-- FOOTER -->
+  <footer id="footer" class="footer dark-background">
+
+    <div class="container footer-top">
+
+      <div class="row gy-4">
+
+        <div class="col-lg-4 col-md-6 footer-about">
+
+          <a href="index.html" class="logo d-flex align-items-center">
+            <span class="sitename">Kaevon<span>.</span></span>
+          </a>
+
+          <p>
+            AI systems, custom software, and business automation
+            designed to help teams work smarter and grow with confidence.
+          </p>
+
+          <div class="social-links d-flex mt-4">
+
+            <a href="https://www.instagram.com/kaevon.ai/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="Instagram">
+              <i class="bi bi-instagram"></i>
+            </a>
+
+            <a href="https://www.linkedin.com/company/kaevon/"
+               target="_blank"
+               rel="noopener noreferrer"
+               aria-label="LinkedIn">
+              <i class="bi bi-linkedin"></i>
+            </a>
+
+          </div>
+
+        </div>
+
+        <div class="col-lg-2 col-md-3 col-6 footer-links">
+          <h4>Explore</h4>
+          <ul>
+            <li><a href="index.html#hero">Home</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="index.html#services">Services</a></li>
+            <li><a href="portfolio-details.html">Testimonials</a></li>
+            <li><a href="index.html#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-2 col-md-3 col-6 footer-links">
+          <h4>Services</h4>
+          <ul>
+            <li><a href="index.html#services">Agentic Commerce</a></li>
+            <li><a href="index.html#services">AI Systems and Agents</a></li>
+            <li><a href="index.html#services">Product Development</a></li>
+            <li><a href="index.html#services">Business Automation</a></li>
+          </ul>
+        </div>
+
+        <div class="col-lg-4 col-md-12 footer-contact">
+          <h4>Get in Touch</h4>
+          <p><a href="index.html#contact">Contact Us</a></p>
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="container copyright text-center mt-4">
+
+      <p>
+        © Copyright
+        <strong class="px-1 sitename">Kaevon</strong>
+        All Rights Reserved
+      </p>
+
+    </div>
+
+  </footer>
+
+  <!-- Scroll to Top -->
+  <a href="#" id="scroll-top" class="scroll-top d-flex align-items-center justify-content-center">
+    <i class="bi bi-arrow-up-short"></i>
+  </a>
+
+  <!-- Preloader -->
+  <div id="preloader"></div>
+
+  <!-- Vendor JS -->
+  <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/vendor/aos/aos.js"></script>
+  <script src="assets/js/main.js"></script>
+
+  <script>
+    AOS.init({
+      duration: 700,
+      once: true
+    });
+  </script>
+
+</body>
+
+</html>
